@@ -254,6 +254,13 @@ def print_summary():
     print()
 
 
+def _csv_safe(value):
+    # Neutralize spreadsheet formula injection (=, +, -, @, tab, CR) on export.
+    if isinstance(value, str) and value[:1] in ("=", "+", "-", "@", "\t", "\r"):
+        return "'" + value
+    return value
+
+
 def export_csv(filepath=CSV_EXPORT_FILE):
     risks = list_risks()
     if not risks:
@@ -263,7 +270,7 @@ def export_csv(filepath=CSV_EXPORT_FILE):
     with open(filepath, "w", newline="", encoding="utf-8") as f:
         writer = csv.DictWriter(f, fieldnames=fieldnames)
         writer.writeheader()
-        writer.writerows(risks)
+        writer.writerows({k: _csv_safe(v) for k, v in row.items()} for row in risks)
     print(f"  Wrote {len(risks)} rows to {filepath}")
 
 
