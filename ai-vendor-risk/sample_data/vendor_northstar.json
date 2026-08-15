@@ -1,0 +1,184 @@
+{
+  "vendor_id": "northstar",
+  "vendor_name": "Northstar Models LLC",
+  "product": "Northstar Document Classifier API (fictional)",
+  "assessor": "Tiffany Walker-Roper",
+  "notes": "Fictional model provider. Strong control attestation.",
+  "responses": [
+    {
+      "question_id": "MDS-01.1",
+      "answer": "yes",
+      "evidence": "Internal SOC 2 report excerpt (fictional) plus model card."
+    },
+    {
+      "question_id": "MDS-02.1",
+      "answer": "yes",
+      "evidence": "Internal SOC 2 report excerpt (fictional) plus model card."
+    },
+    {
+      "question_id": "MDS-06.1",
+      "answer": "yes",
+      "evidence": "Internal SOC 2 report excerpt (fictional) plus model card."
+    },
+    {
+      "question_id": "MDS-07.1",
+      "answer": "yes",
+      "evidence": "Internal SOC 2 report excerpt (fictional) plus model card."
+    },
+    {
+      "question_id": "MDS-08.1",
+      "answer": "yes",
+      "evidence": "Internal SOC 2 report excerpt (fictional) plus model card."
+    },
+    {
+      "question_id": "MDS-09.1",
+      "answer": "yes",
+      "evidence": "Internal SOC 2 report excerpt (fictional) plus model card."
+    },
+    {
+      "question_id": "MDS-10.1",
+      "answer": "yes",
+      "evidence": "Internal SOC 2 report excerpt (fictional) plus model card."
+    },
+    {
+      "question_id": "MDS-12.1",
+      "answer": "partial",
+      "evidence": "Open-model use allowed for non-prod only."
+    },
+    {
+      "question_id": "MDS-13.1",
+      "answer": "yes",
+      "evidence": "Internal SOC 2 report excerpt (fictional) plus model card."
+    },
+    {
+      "question_id": "DSP-03.1",
+      "answer": "yes",
+      "evidence": "Internal SOC 2 report excerpt (fictional) plus model card."
+    },
+    {
+      "question_id": "DSP-04.1",
+      "answer": "yes",
+      "evidence": "Internal SOC 2 report excerpt (fictional) plus model card."
+    },
+    {
+      "question_id": "DSP-05.1",
+      "answer": "yes",
+      "evidence": "Internal SOC 2 report excerpt (fictional) plus model card."
+    },
+    {
+      "question_id": "DSP-15.1",
+      "answer": "yes",
+      "evidence": "Internal SOC 2 report excerpt (fictional) plus model card."
+    },
+    {
+      "question_id": "DSP-16.1",
+      "answer": "yes",
+      "evidence": "Internal SOC 2 report excerpt (fictional) plus model card."
+    },
+    {
+      "question_id": "DSP-17.1",
+      "answer": "yes",
+      "evidence": "Internal SOC 2 report excerpt (fictional) plus model card."
+    },
+    {
+      "question_id": "DSP-20.1",
+      "answer": "yes",
+      "evidence": "Internal SOC 2 report excerpt (fictional) plus model card."
+    },
+    {
+      "question_id": "DSP-21.1",
+      "answer": "yes",
+      "evidence": "Internal SOC 2 report excerpt (fictional) plus model card."
+    },
+    {
+      "question_id": "DSP-23.1",
+      "answer": "yes",
+      "evidence": "Internal SOC 2 report excerpt (fictional) plus model card."
+    },
+    {
+      "question_id": "STA-01.1",
+      "answer": "yes",
+      "evidence": "Internal SOC 2 report excerpt (fictional) plus model card."
+    },
+    {
+      "question_id": "STA-08.1",
+      "answer": "yes",
+      "evidence": "Internal SOC 2 report excerpt (fictional) plus model card."
+    },
+    {
+      "question_id": "STA-09.1",
+      "answer": "yes",
+      "evidence": "Internal SOC 2 report excerpt (fictional) plus model card."
+    },
+    {
+      "question_id": "STA-10.1",
+      "answer": "yes",
+      "evidence": "Internal SOC 2 report excerpt (fictional) plus model card."
+    },
+    {
+      "question_id": "STA-13.1",
+      "answer": "yes",
+      "evidence": "Internal SOC 2 report excerpt (fictional) plus model card."
+    },
+    {
+      "question_id": "STA-16.1",
+      "answer": "yes",
+      "evidence": "Internal SOC 2 report excerpt (fictional) plus model card."
+    },
+    {
+      "question_id": "LOG-01.1",
+      "answer": "yes",
+      "evidence": "Internal SOC 2 report excerpt (fictional) plus model card."
+    },
+    {
+      "question_id": "LOG-03.1",
+      "answer": "yes",
+      "evidence": "Internal SOC 2 report excerpt (fictional) plus model card."
+    },
+    {
+      "question_id": "LOG-07.1",
+      "answer": "yes",
+      "evidence": "Internal SOC 2 report excerpt (fictional) plus model card."
+    },
+    {
+      "question_id": "LOG-14.1",
+      "answer": "yes",
+      "evidence": "Internal SOC 2 report excerpt (fictional) plus model card."
+    },
+    {
+      "question_id": "LOG-15.1",
+      "answer": "yes",
+      "evidence": "Internal SOC 2 report excerpt (fictional) plus model card."
+    },
+    {
+      "question_id": "LOG-16.1",
+      "answer": "yes",
+      "evidence": "Internal SOC 2 report excerpt (fictional) plus model card."
+    },
+    {
+      "question_id": "SEF-01.1",
+      "answer": "yes",
+      "evidence": "Internal SOC 2 report excerpt (fictional) plus model card."
+    },
+    {
+      "question_id": "SEF-03.1",
+      "answer": "yes",
+      "evidence": "Internal SOC 2 report excerpt (fictional) plus model card."
+    },
+    {
+      "question_id": "SEF-04.1",
+      "answer": "yes",
+      "evidence": "Internal SOC 2 report excerpt (fictional) plus model card."
+    },
+    {
+      "question_id": "SEF-07.1",
+      "answer": "yes",
+      "evidence": "Internal SOC 2 report excerpt (fictional) plus model card."
+    },
+    {
+      "question_id": "SEF-08.1",
+      "answer": "yes",
+      "evidence": "Internal SOC 2 report excerpt (fictional) plus model card."
+    }
+  ]
+}
