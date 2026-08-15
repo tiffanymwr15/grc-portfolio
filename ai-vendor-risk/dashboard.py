@@ -416,4 +416,4 @@ if __name__ == "__main__":
     print("\n  AI Vendor Risk Dashboard")
     print("  http://127.0.0.1:5002")
     print("  Ctrl+C to stop\n")
-    app.run(debug=True, host="127.0.0.1", port=5002, use_reloader=False)
+    app.run(debug=False, host="127.0.0.1", port=5002, use_reloader=False)

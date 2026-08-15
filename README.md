@@ -301,6 +301,14 @@ trust-agent is designed to feed directly into the portfolio tools above: its vio
 
 ---
 
+## Related Project: AI Vendor Due Diligence (in this repo)
+
+**[ai-vendor-risk/](ai-vendor-risk/)** — A standalone toolkit in this repo for **AI vendor due diligence** on the CSA AI Controls Matrix. A 35-question AICM/AI-CAIQ lite questionnaire goes in; gaps are detected, scored, mapped to ISO/IEC 42001 and NIST AI RMF (with NYDFS and MITRE ATLAS overlays), stored in a SQLite risk register, and rendered on a Flask dashboard.
+
+It reuses this portfolio's patterns with AI-specific retargeting: `catalog_mapper.py` mirrors `control_mapper.py`, its register mirrors `ai_risk_register.py`, and its dashboard mirrors `grc_dashboard.py`. Includes its own [README](ai-vendor-risk/README.md), [STRIDE threat model](ai-vendor-risk/threat-model-report.md), and fictional sample vendors.
+
+---
+
 ## Tech Stack
 
 - **Language:** Python 3.13
