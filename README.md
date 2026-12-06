@@ -2,7 +2,7 @@
 
 A collection of Python-based Governance, Risk, and Compliance (GRC) automation tools built for cloud security operations. Each tool maps to real-world compliance frameworks including **NIST 800-53**, **CIS Benchmarks**, **ISO 27001**, **SOC 2**, **EU AI Act**, and **NIST AI RMF**.
 
-All tools include mock/demo modes — no AWS credentials required to explore functionality.
+The 14 lesson scripts run on their own. Several of them can use bundled sample data so you can see the output before connecting a cloud account. The packaging CLI does not call those scripts.
 
 ---
 
@@ -24,7 +24,7 @@ All tools include mock/demo modes — no AWS credentials required to explore fun
 | 12 | [AI Risk Register](#ai-risk-register) | AI/ML-specific risk tracking with OWASP LLM Top 10 | NIST AI RMF, EU AI Act, ISO 42001 |
 | 13 | [GRC Alerter](#grc-alerter) | Slack/Teams/email notifications with retry logic | NIST AU-6 |
 | 14 | [GRC Dashboard](#grc-dashboard) | Flask web dashboard for centralized GRC visibility | — |
-| 15 | [GRC Framework](#grc-framework) | Capstone package unifying all tools | All of the above |
+| 15 | [GRC Framework](#grc-framework) | Packaging CLI. Prints sample output and does not call the 14 scripts | Sample output |
 
 ---
 
@@ -264,13 +264,13 @@ python grc_dashboard.py    # Start server at http://127.0.0.1:5000
 
 ## GRC Framework
 
-**`grc_framework/`** — Capstone package that unifies all tools into a professional Python package with CLI, shared config, and unit tests.
+**`grc_framework/`** is a Python package in this repo, with shared configuration, a CLI entry point, and pytest. `python -m grc_framework` prints sample output. It does not run the 14 lesson scripts.
 
 ```bash
 python -m grc_framework version          # Show version
-python -m grc_framework audit iam        # Run IAM audit
-python -m grc_framework report compliance --markdown  # Generate report
-python -m grc_framework scan s3          # Scan S3 buckets
+python -m grc_framework audit iam        # Prints a sample IAM line
+python -m grc_framework report compliance --markdown  # Writes a sample report
+python -m grc_framework scan s3          # Prints a sample S3 line
 python -m pytest grc_framework/tests/ -v # Run test suite
 ```
 
@@ -291,13 +291,11 @@ grc_framework/
 
 ---
 
-## Related Project: Runtime AI Usage Governance
+## Related project: AI usage governance
 
-The tools above focus on infrastructure and policy-layer GRC. For **application-layer AI governance** — runtime monitoring of how people actually use LLMs, with risk scoring, policy enforcement, and compliance mapping — see:
+The tools above are lesson scripts. For a batch review of LLM prompts and outputs, see:
 
-**[trust-agent](https://github.com/tiffanymwr15/trust-agent)** — Assesses AI prompts and outputs for PII and credential exposure, scores risk using weighted factors, maps violations to GDPR / SOC2 / ISO 27001 / NIST AI RMF, routes alerts by severity, and generates audit-ready reports. Ships with 4 Python tools, 8 Claude Code skills, and a one-command orchestrator.
-
-trust-agent is designed to feed directly into the portfolio tools above: its violations populate `ai_risk_register.py`, its alerts route through `grc_alerter.py`, its reports flow into `grc_dashboard.py`, and its framework mappings extend `control_mapper.py`.
+**[trust-agent](https://github.com/tiffanymwr15/trust-agent)**. `python run_batch.py sample_data/events.json` runs the bundled sample through regex detection, weighted scoring, and framework mapping, then writes a JSON report under `reports/`. It reviews a file. It is not a live monitor, and it is not wired into the 14 scripts above.
 
 ---
 
