@@ -1,7 +1,7 @@
 # GRC Automation Framework
 
 ## Purpose
-The capstone project — a professional Python package that unifies all previous tools into a single, organized framework. Demonstrates proper package structure, `__init__.py`, shared configuration, CLI entry points, and unit testing with pytest.
+A Python package in this repo. The CLI prints sample output and does not call the 14 lesson scripts. It demonstrates package structure, `__init__.py`, shared configuration, a CLI entry point, and unit testing with pytest.
 
 ## Package Structure
 ```
@@ -45,12 +45,12 @@ python -m pytest tests/ -v
 |---------|-------------|
 | `version` | Show version info |
 | `config` | Display current configuration |
-| `audit <target>` | Run compliance audit (iam, s3, cloudtrail, all) |
-| `scan <resource>` | Scan resources (s3, cloudtrail, drift, cfn) |
-| `report <type>` | Generate report (compliance, risk, executive) |
-| `risk <operation>` | Risk register ops (list, add, update, summary) |
-| `alert` | Send test alert |
-| `dashboard` | Start web dashboard |
+| `audit <target>` | Print sample audit output (iam, s3, cloudtrail, all) |
+| `scan <resource>` | Print sample scan output (s3, cloudtrail, drift, cfn) |
+| `report <type>` | Write a sample report (compliance, risk, executive) |
+| `risk <operation>` | Print sample risk-register output (list, add, update, summary) |
+| `alert` | Print a sample alert line |
+| `dashboard` | Print the sample dashboard startup text |
 
 ## Configuration
 Set via environment variables:
