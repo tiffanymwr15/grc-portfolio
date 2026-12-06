@@ -1,7 +1,0 @@
-reports/
-__pycache__/
-*.pyc
-.venv/
-catalog_raw/
-*.db
-*_export.csv
