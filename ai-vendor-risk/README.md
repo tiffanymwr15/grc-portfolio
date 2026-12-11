@@ -1,6 +1,6 @@
 # AI Vendor Risk Toolkit
 
-A small GRC suite for **AI vendor due diligence**. It is a scoped implementation of the Cloud Security Alliance [AI Controls Matrix (AICM)](https://cloudsecurityalliance.org/artifacts/ai-controls-matrix-v1-1) v1.1.1 and [AI-CAIQ](https://cloudsecurityalliance.org/artifacts/ai-controls-matrix-v1-1) v1.1.0, not a new control taxonomy and not CSA STAR for AI.
+A small GRC suite for **AI vendor due diligence**. It is a scoped implementation of the Cloud Security Alliance [AI Controls Matrix (AICM)](https://cloudsecurityalliance.org/artifacts/ai-controls-matrix-v1-1) v1.1.1 and [AI-CAIQ](https://cloudsecurityalliance.org/artifacts/ai-controls-matrix-v1-1) v1.1.0, not a new control taxonomy and not CSA STAR for AI. *Still a work in progress*
 
 ## What it is
 
